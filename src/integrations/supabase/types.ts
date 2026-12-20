@@ -24,6 +24,7 @@ export type Database = {
           link: string
           sort_order: number
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           alt?: string
